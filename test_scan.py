@@ -2,7 +2,7 @@ import sys
 import threading
 import queue
 from pathlib import Path
-from controller import ScanController
+from cfc.controller import ScanController
 
 # Simple headless test harness to exercise ScanController without GUI.
 
