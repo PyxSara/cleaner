@@ -1,0 +1,16 @@
+{
+  "language": "T\u00fcrk\u00e7e",
+  "dry_run": true,
+  "enabled_types": [
+    "Images",
+    "Text",
+    "PDF",
+    "Word",
+    "Excel",
+    "PowerPoint",
+    "Audio"
+  ],
+  "action_mode": "preview",
+  "hashing": false,
+  "manifest": false
+}
